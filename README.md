@@ -78,7 +78,7 @@ I enjoy building real-world systems involving distributed workflows, integration
 
 ## 📌 Featured Projects
 
-### 🔹 Agile Receivables Platform
+### 🔹 [Agile Receivables Platform](https://agilereceivables.com/)
 
 Multi-tenant receivables automation platform with event-driven workflows, AI voice agents, Stripe integrations, Twilio messaging pipelines, and React Flow-based campaign orchestration.
 
@@ -86,7 +86,7 @@ Multi-tenant receivables automation platform with event-driven workflows, AI voi
 
 ---
 
-### 🔹 GST Manager Platform
+### 🔹 [GST Manager Platform](https://gstmanager.com/)
 
 Full-stack GST filing and compliance platform with RBAC systems, Razorpay payment infrastructure, admin/customer dashboards, and automated operational workflows.
 
