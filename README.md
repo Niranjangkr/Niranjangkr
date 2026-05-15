@@ -47,9 +47,3 @@ I enjoy building real-world systems involving distributed workflows, integration
 ## ⚡ Fun Fact
 
 Outside of engineering, I spend a lot of time watching anime, gaming, and exploring random technologies and systems out of curiosity.
-
----
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Niranjangkr&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Niranjangkr&layout=compact&hide_border=true)
